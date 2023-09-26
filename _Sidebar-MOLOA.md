@@ -10,7 +10,7 @@
 
 ## [🧐 고민]()
 
-- [하드 코딩 되어있는 데이터들, HTTP 요청으로 불러오는게 더 나을까?]()
+- [하드 코딩 되어있는 데이터들, HTTP 요청으로 불러오는게 더 나을까?](https://github.com/AkoIsCat/MOLOA/wiki/%ED%95%98%EB%93%9C-%EC%BD%94%EB%94%A9-%EB%90%98%EC%96%B4%EC%9E%88%EB%8A%94-%EB%8D%B0%EC%9D%B4%ED%84%B0%EB%93%A4,-HTTP-%EC%9A%94%EC%B2%AD%EC%9C%BC%EB%A1%9C-%EB%B6%88%EB%9F%AC%EC%98%A4%EB%8A%94%EA%B2%8C-%EB%8D%94-%EB%82%98%EC%9D%84%EA%B9%8C%3F)
 - [폴더구조, 이대로 괜찮은가?]()
 - [API 1분 100회 횟수 제한, 어떻게 하면 호출 횟수를 줄일 수 있을까?]()
 - [컴포넌트의 key를 과연 index로 해도되는것인가?]()
