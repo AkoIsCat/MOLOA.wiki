@@ -1,4 +1,4 @@
-# ⚽ Trouble Shooting
+# ⚽ Trouble Shooting 내역
 
 - [툴팁 렌더링 위치 관련 문제](https://github.com/AkoIsCat/MOLOA/wiki/%ED%88%B4%ED%8C%81-%EB%A0%8C%EB%8D%94%EB%A7%81-%EC%9C%84%EC%B9%98-%EA%B4%80%EB%A0%A8-%EB%AC%B8%EC%A0%9C)
 - [장비 효과 조회 시 API 데이터 구조 변경으로 인한 문제](https://github.com/AkoIsCat/MOLOA/wiki/%EC%9E%A5%EB%B9%84-%ED%9A%A8%EA%B3%BC-%EC%A1%B0%ED%9A%8C-%EC%8B%9C-API-%EB%8D%B0%EC%9D%B4%ED%84%B0-%EA%B5%AC%EC%A1%B0-%EB%B3%80%EA%B2%BD%EC%9C%BC%EB%A1%9C-%EC%9D%B8%ED%95%9C-%EB%AC%B8%EC%A0%9C)
