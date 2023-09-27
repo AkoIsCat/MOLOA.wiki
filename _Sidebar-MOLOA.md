@@ -8,7 +8,7 @@
 - [📜 커밋 가이드](https://github.com/AkoIsCat/MOLOA/wiki/%F0%9F%93%9C-%EC%BB%A4%EB%B0%8B-%EA%B0%80%EC%9D%B4%EB%93%9C)
 
 
-## [🧐 고민]()
+## [🧐 고민](https://github.com/AkoIsCat/MOLOA/wiki/%F0%9F%A7%90-%EA%B3%A0%EB%AF%BC)
 
 - [하드 코딩 되어있는 데이터들, HTTP 요청으로 불러오는게 더 나을까?](https://github.com/AkoIsCat/MOLOA/wiki/%ED%95%98%EB%93%9C-%EC%BD%94%EB%94%A9-%EB%90%98%EC%96%B4%EC%9E%88%EB%8A%94-%EB%8D%B0%EC%9D%B4%ED%84%B0%EB%93%A4,-HTTP-%EC%9A%94%EC%B2%AD%EC%9C%BC%EB%A1%9C-%EB%B6%88%EB%9F%AC%EC%98%A4%EB%8A%94%EA%B2%8C-%EB%8D%94-%EB%82%98%EC%9D%84%EA%B9%8C%3F)
 - [폴더구조, 이대로 괜찮은가?](https://github.com/AkoIsCat/MOLOA/wiki/%ED%8F%B4%EB%8D%94-%EA%B5%AC%EC%A1%B0,-%EC%9D%B4%EB%8C%80%EB%A1%9C-%EA%B4%9C%EC%B0%AE%EC%9D%80%EA%B0%80%3F)
