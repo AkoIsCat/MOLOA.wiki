@@ -11,7 +11,7 @@
 ## [🧐 고민]()
 
 - [하드 코딩 되어있는 데이터들, HTTP 요청으로 불러오는게 더 나을까?](https://github.com/AkoIsCat/MOLOA/wiki/%ED%95%98%EB%93%9C-%EC%BD%94%EB%94%A9-%EB%90%98%EC%96%B4%EC%9E%88%EB%8A%94-%EB%8D%B0%EC%9D%B4%ED%84%B0%EB%93%A4,-HTTP-%EC%9A%94%EC%B2%AD%EC%9C%BC%EB%A1%9C-%EB%B6%88%EB%9F%AC%EC%98%A4%EB%8A%94%EA%B2%8C-%EB%8D%94-%EB%82%98%EC%9D%84%EA%B9%8C%3F)
-- [폴더구조, 이대로 괜찮은가?]()
+- [폴더구조, 이대로 괜찮은가?](https://github.com/AkoIsCat/MOLOA/wiki/%ED%8F%B4%EB%8D%94-%EA%B5%AC%EC%A1%B0,-%EC%9D%B4%EB%8C%80%EB%A1%9C-%EA%B4%9C%EC%B0%AE%EC%9D%80%EA%B0%80%3F)
 - [API 1분 100회 횟수 제한, 어떻게 하면 호출 횟수를 줄일 수 있을까?](https://github.com/AkoIsCat/MOLOA/wiki/API-1%EB%B6%84-100%ED%9A%8C-%ED%9A%9F%EC%88%98-%EC%A0%9C%ED%95%9C,-%EC%96%B4%EB%96%BB%EA%B2%8C-%ED%95%98%EB%A9%B4-%ED%98%B8%EC%B6%9C-%ED%9A%9F%EC%88%98%EB%A5%BC-%EC%A4%84%EC%9D%BC-%EC%88%98-%EC%9E%88%EC%9D%84%EA%B9%8C%3F)
 - [컴포넌트의 key를 과연 index로 해도 괜찮은것인가?](https://github.com/AkoIsCat/MOLOA/wiki/%EC%BB%B4%ED%8F%AC%EB%84%8C%ED%8A%B8%EC%9D%98-key%EB%A5%BC-%EA%B3%BC%EC%97%B0-index%EB%A1%9C-%ED%95%B4%EB%8F%84-%EA%B4%9C%EC%B0%AE%EC%9D%80-%EA%B2%83%EC%9D%B8%EA%B0%80)
 
