@@ -1,6 +1,6 @@
 # MOLOA🎮
 
-## [✨프로젝트 소개](https://github.com/AkoIsCat/MOLOA/wiki)
+## [✨프로젝트 소개](https://github.com/AkoIsCat/MOLOA/wiki/%E2%9C%A8%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EC%86%8C%EA%B0%9C)
 
 - [💡 사용 설명서](https://github.com/AkoIsCat/MOLOA/wiki/%F0%9F%92%A1-%EC%82%AC%EC%9A%A9-%EC%84%A4%EB%AA%85%EC%84%9C)
 - [🗂 기술 스택](https://github.com/AkoIsCat/MOLOA/wiki/%F0%9F%97%82-%EA%B8%B0%EC%88%A0-%EC%8A%A4%ED%83%9D)
