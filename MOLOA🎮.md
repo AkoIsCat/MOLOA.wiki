@@ -1,4 +1,4 @@
-# MOLOA🎮
+# [MOLOA🎮](https://github.com/AkoIsCat/MOLOA/wiki)
 
 ## [✨프로젝트 소개](https://github.com/AkoIsCat/MOLOA/wiki)
 
